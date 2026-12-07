@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آية للمفروشات | AYA Home Textiles</title>
+  <meta name="description" content="آية للمفروشات - أجود خامات ملايات السرير، مفارش العرايس الفاخرة، والكوفرتات القطنية. توصيل للقاهرة والجيزة وشحن لجميع محافظات مصر." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #14243b;
+      --navy-dark: #0d1828;
+      --gold: #c6a15b;
+      --gold-light: #e0c389;
+      --cream: #faf8f5;
+      --white: #ffffff;
+      --text: #2c3540;
+      --muted: #6c757d;
+      --whatsapp: #25d366;
+      --whatsapp-dark: #1ebe5d;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* الهيدر */
+    header {
+      background: var(--navy);
+      color: var(--white);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      border-bottom: 2px solid var(--gold);
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--white);
+    }
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border: 2px solid var(--gold);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--gold);
+      background: var(--navy-dark);
+    }
+    .brand-text h1 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--white);
+    }
+    .brand-text span {
+      font-size: 0.75rem;
+      letter-spacing: 1.5px;
+      color: var(--gold-light);
+      display: block;
+    }
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      margin-right: 20px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: var(--gold); }
+
+    /* الواجهة الرئيسية */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 100%);
+      color: var(--white);
+      padding: 75px 20px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(198, 161, 91, 0.15);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 6px 18px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      margin-bottom: 18px;
+    }
+    .hero h2 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      margin-bottom: 15px;
+      line-height: 1.35;
+    }
+    .hero h2 span { color: var(--gold); }
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 30px;
+      color: #d8dee6;
+      font-size: 1.08rem;
+    }
+    .hero-btns {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 26px;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy-dark);
+    }
+    .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); }
+    .btn-outline {
+      border: 1.5px solid var(--gold);
+      color: var(--white);
+      background: transparent;
+    }
+    .btn-outline:hover { background: rgba(198, 161, 91, 0.15); }
+
+    /* المميزات */
+    .features {
+      max-width: 1200px;
+      margin: -35px auto 40px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      position: relative;
+      z-index: 10;
+    }
+    .feature-card {
+      background: var(--white);
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(20, 36, 59, 0.08);
+      text-align: center;
+      border-top: 3px solid var(--gold);
+    }
+    .feature-card h3 { color: var(--navy); font-size: 1.15rem; margin-bottom: 6px; }
+    .feature-card p { color: var(--muted); font-size: 0.92rem; }
+
+    /* الأقسام والكتالوج */
+    .section {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+    .section-title h2 {
+      font-size: 1.9rem;
+      color: var(--navy);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .section-title .line {
+      width: 70px;
+      height: 3px;
+      background: var(--gold);
+      margin: 0 auto 12px;
+    }
+    .section-title p { color: var(--muted); }
+
+    /* أزرار الفلترة */
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 35px;
+    }
+    .filter-btn {
+      padding: 8px 20px;
+      border-radius: 50px;
+      border: 1.5px solid var(--navy);
+      background: transparent;
+      color: var(--navy);
+      font-family: 'Cairo', sans-serif;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--navy);
+      color: var(--gold-light);
+    }
+
+    /* شبكة المنتجات */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    .product-card {
+      background: var(--white);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+      transition: transform 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid #eee8de;
+    }
+    .product-card:hover { transform: translateY(-5px); }
+    .product-img {
+      height: 230px;
+      background-color: #e9e2d6;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .product-tag {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: var(--navy);
+      color: var(--gold-light);
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    .product-body {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .product-body h3 {
+      color: var(--navy);
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+    .product-body p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+    .btn-wa {
+      width: 100%;
+      background: var(--whatsapp);
+      color: var(--white);
+      padding: 11px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background 0.3s;
+    }
+    .btn-wa:hover { background: var(--whatsapp-dark); }
+
+    /* من نحن والتوصيل */
+    .about-box {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 16px;
+      padding: 45px 30px;
+      text-align: center;
+      border: 1px solid var(--gold);
+    }
+    .about-box h2 { color: var(--gold); font-size: 1.8rem; margin-bottom: 15px; }
+    .about-box p { max-width: 750px; margin: 0 auto 20px; color: #e2e8f0; font-size: 1.05rem; }
+
+    /* الفوتر */
+    footer {
+      background: var(--navy-dark);
+      color: #cbd5e1;
+      padding: 40px 20px 25px;
+      text-align: center;
+      margin-top: 60px;
+      border-top: 3px solid var(--gold);
+    }
+    footer h3 { color: var(--gold); margin-bottom: 10px; }
+    .footer-info { margin: 15px 0; font-size: 0.95rem; }
+    .copyright {
+      margin-top: 25px;
+      padding-top: 15px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+
+    /* زر واتساب عائم */
+    .floating-wa {
+      position: fixed;
+      bottom: 22px;
+      left: 22px;
+      background: var(--whatsapp);
+      color: var(--white);
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+      z-index: 999;
+      text-decoration: none;
+      font-size: 28px;
+      transition: transform 0.3s;
+    }
+    .floating-wa:hover { transform: scale(1.08); }
+
+    @media (max-width: 600px) {
+      .hero h2 { font-size: 1.75rem; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <div class="brand-icon">آية</div>
+        <div class="brand-text">
+          <h1>آية للمفروشات</h1>
+          <span>AYA HOME TEXTILES</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#products">المنتجات</a>
+        <a href="#about">من نحن</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- الواجهة الرئيسية -->
+  <section class="hero">
+    <div class="hero-badge">تشكيلة 2026 الفاخرة للمنزل العصري</div>
+    <h2>لمسة فخامة وراحة في كل ركن مع <span>آية للمفروشات</span></h2>
+    <p>نقدم لكم أرقى تشكيلة من ملايات السرير القطنية، مفارش العرايس الفاخرة، والكوفرتات بأجود الخامات وأعلى دقة في التشطيب.</p>
+    <div class="hero-btns">
+      <a href="#products" class="btn btn-gold">تصفح الكتالوج الآن</a>
+      <a href="#" class="btn btn-outline direct-wa">تواصل معنا عبر واتساب</a>
+    </div>
+  </section>
+
+  <!-- المميزات -->
+  <section class="features">
+    <div class="feature-card">
+      <h3>خامات قطنية فاخرة</h3>
+      <p>أقمشة ناعمة عالية الجودة تضمن لك راحة مثالية وثبات في الألوان مع الغسيل.</p>
+    </div>
+    <div class="feature-card">
+      <h3>توصيل القاهرة والجيزة</h3>
+      <p>توصيل سريع ومباشر لباب البيت في جميع مناطق القاهرة الكبرى والجيزة.</p>
+    </div>
+    <div class="feature-card">
+      <h3>شحن لجميع المحافظات</h3>
+      <p>نصل إليك أينما كنت في جميع محافظات مصر بتغليف آمن ومحكم.</p>
+    </div>
+  </section>
+
+  <!-- كتالوج المنتجات -->
+  <section class="section" id="products">
+    <div class="section-title">
+      <h2>كتالوج المنتجات</h2>
+      <div class="line"></div>
+      <p>اختار المنتج واضغط على "اسأل عن السعر على واتساب" لمعرفة التفاصيل والألوان المتاحة</p>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" onclick="filterProducts('all', this)">الكل</button>
+      <button class="filter-btn" onclick="filterProducts('sheets', this)">ملايات سرير</button>
+      <button class="filter-btn" onclick="filterProducts('bedspreads', this)">مفارش سرير</button>
+      <button class="filter-btn" onclick="filterProducts('comforters', this)">كوفرتات</button>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+      <!-- منتج 1 -->
+      <div class="product-card" data-category="sheets">
+        <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80');">
+          <span class="product-tag">ملايات سرير</span>
+        </div>
+        <div class="product-body">
+          <div>
+            <h3>طقم ملاية قطن مصري فاخر - 5 قطع</h3>
+            <p>ملاية أستك أو فلات + 2 كيس مخدة + 2 كيس خدادية بتطريز هادئ وخامة قطن 100%.</p>
+          </div>
+          <a href="#" class="btn-wa wa-product" data-product="طقم ملاية قطن مصري فاخر - 5 قطع">💬 اسأل عن السعر على واتساب</a>
+        </div>
+      </div>
+
+      <!-- منتج 2 -->
+      <div class="product-card" data-category="bedspreads">
+        <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80');">
+          <span class="product-tag">مفارش سرير</span>
+        </div>
+        <div class="product-body">
+          <div>
+            <h3>مفرش سرير تركي كابيتونيه فاخر</h3>
+            <p>تصميم ملكي راقٍ مناسب لغرف النوم الرئيسية وتجهيز العرايس مع خداديات مطرزة.</p>
+          </div>
+          <a href="#" class="btn-wa wa-product" data-product="مفرش سرير تركي كابيتونيه فاخر">💬 اسأل عن السعر على واتساب</a>
+        </div>
+      </div>
+
+      <!-- منتج 3 -->
+      <div class="product-card" data-category="comforters">
+        <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=80');">
+          <span class="product-tag">كوفرتات</span>
+        </div>
+        <div class="product-body">
+          <div>
+            <h3>كوفرتة قطن بيكيه صيفي مودرن</h3>
+            <p>خفيفة وعملية للاستخدام اليومي، متوفرة بألوان عصرية هادئة تناسب كل الديكورات.</p>
+          </div>
+          <a href="#" class="btn-wa wa-product" data-product="كوفرتة قطن بيكيه صيفي مودرن">💬 اسأل عن السعر على واتساب</a>
+        </div>
+      </div>
+
+      <!-- منتج 4 -->
+      <div class="product-card" data-category="sheets">
+        <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80');">
+          <span class="product-tag">ملايات سرير</span>
+        </div>
+        <div class="product-body">
+          <div>
+            <h3>طقم ملايات فندقي مقلم (ساتان قطن)</h3>
+            <p>نعومة فائقة ولمعة فندقية راقية باللون الأبيض والأوف وايت والكحلي.</p>
+          </div>
+          <a href="#" class="btn-wa wa-product" data-product="طقم ملايات فندقي مقلم (ساتان قطن)">💬 اسأل عن السعر على واتساب</a>
+        </div>
+      </div>
+
+      <!-- منتج 5 -->
+      <div class="product-card" data-category="bedspreads">
+        <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1616627561950-9f746e330187?auto=format&fit=crop&w=800&q=80');">
+          <span class="product-tag">مفارش سرير</span>
+        </div>
+        <div class="product-body">
+          <div>
+            <h3>مفرش قطيفة مضغوط دفاية شتوي</h3>
+            <p>ملمس مخملي ناعم وتدفئة مثالية في الشتاء مع نقوش بارزة أنيقة.</p>
+          </div>
+          <a href="#" class="btn-wa wa-product" data-product="مفرش قطيفة مضغوط دفاية شتوي">💬 اسأل عن السعر على واتساب</a>
+        </div>
+      </div>
+
+      <!-- منتج 6 -->
+      <div class="product-card" data-category="comforters">
+        <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=800&q=80');">
+          <span class="product-tag">كوفرتات</span>
+        </div>
+        <div class="product-body">
+          <div>
+            <h3>طقم كوفرتة جكار 4 قطع (وجهين)</h3>
+            <p>تصميم عملي بوجهين مختلفين يمنحك تجديداً دائماً لغرفة النوم مع أكياس مخدات متناسقة.</p>
+          </div>
+          <a href="#" class="btn-wa wa-product" data-product="طقم كوفرتة جكار 4 قطع (وجهين)">💬 اسأل عن السعر على واتساب</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- من نحن -->
+  <section class="section" id="about">
+    <div class="about-box">
+      <h2>لماذا تختار آية للمفروشات؟</h2>
+      <p>في <strong>آية للمفروشات (AYA Home Textiles)</strong> نهتم بأدق التفاصيل لنقدم لك منتجات تجمع بين المتانة والنعومة والذوق الرفيع. نوفر خدمة التوصيل السريع داخل <strong>القاهرة والجيزة</strong>، مع إمكانية الشحن السريع والآمن إلى <strong>جميع محافظات الجمهورية</strong>.</p>
+      <a href="#" class="btn btn-gold direct-wa">اطلب الكتالوج الكامل على واتساب</a>
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer id="contact">
+    <h3>آية للمفروشات | AYA Home Textiles</h3>
+    <div class="footer-info">
+      <p>التوصيل: القاهرة والجيزة | شحن لجميع المحافظات</p>
+      <p>للطلب والاستفسار واتساب: <strong dir="ltr" id="displayPhone">01001951418</strong></p>
+    </div>
+    <div class="copyright">
+      © 2026 آية للمفروشات - جميع الحقوق محفوظة | ayahometextiles.com
+    </div>
+  </footer>
+
+  <!-- أيقونة واتساب عائمة -->
+  <a href="#" class="floating-wa direct-wa" title="تواصل معنا عبر واتساب">💬</a>
+
+  <script>
+    // =========================================================
+    // لتغيير رقم الواتساب مستقبلاً، عدّل الرقم في السطر التالي فقط:
+    const WHATSAPP_NUMBER = "201001951418"; 
+    const DISPLAY_PHONE   = "01001951418";
+    // =========================================================
+
+    document.getElementById("displayPhone").textContent = DISPLAY_PHONE;
+
+    // تفعيل أزرار المنتجات برسالة مخصصة باسم كل منتج
+    document.querySelectorAll(".wa-product").forEach(btn => {
+      const productName = btn.getAttribute("data-product");
+      const message = encodeURIComponent(`السلام عليكم، كنت حابب أسأل عن سعر وتفاصيل: ${productName}`);
+      btn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+      btn.target = "_blank";
+    });
+
+    // تفعيل أزرار التواصل العام
+    document.querySelectorAll(".direct-wa").forEach(btn => {
+      const message = encodeURIComponent("السلام عليكم آية للمفروشات، كنت حابب أستفسر عن المنتجات المتاحة.");
+      btn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+      btn.target = "_blank";
+    });
+
+    // فلترة الأقسام
+    function filterProducts(category, btnElement) {
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btnElement.classList.add("active");
+
+      document.querySelectorAll(".product-card").forEach(card => {
+        if (category === "all" || card.getAttribute("data-category") === category) {
+          card.style.display = "flex";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+  </script>
+</body>
+</html>
